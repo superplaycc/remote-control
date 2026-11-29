@@ -42,4 +42,4 @@ cargo build --release -p relay-control
 powershell -NoProfile -ExecutionPolicy Bypass -File scripts/test-media-session.ps1
 ```
 
-The current Media Foundation encoder is a software H.264 path. Requested 2560×1440/120 FPS is a configuration target; hardware encoding, sustained throughput, input end-to-end behavior and real-network latency need separate measurement.
+The Media Foundation H.264 encoder now prefers a hardware MFT and falls back to software in `auto` mode. `software` forces software; strict `hardware` fails explicitly if no compatible hardware encoder is available. The WinUI default is 1920×1080/30 FPS at 8 Mbps. Requested 2560×1440/120 FPS remains a configuration target, not a sustained-throughput guarantee; input end-to-end behavior and real-network latency need separate measurement. See [hardware encoding](hardware-encoding.md) and the root README for current defaults.
