@@ -1,0 +1,77 @@
+; RemoteControl 简体中文安装向导消息覆盖
+; 基于 Inno Setup 6 的默认消息，仅覆盖安装/卸载向导中显示的文字。
+
+[LangOptions]
+LanguageName=简体中文
+LanguageID=$0804
+LanguageCodePage=936
+DialogFontName=Microsoft YaHei UI
+DialogFontSize=9
+WelcomeFontName=Microsoft YaHei UI
+WelcomeFontSize=14
+
+[Messages]
+SetupWindowTitle=安装 - %1
+SetupAppTitle=安装程序
+WizardPassword=密码
+WizardLicense=许可协议
+WizardInfoBefore=信息
+WizardInfoAfter=信息
+WizardUserInfo=用户信息
+WizardSelectDir=选择安装位置
+WizardSelectComponents=选择组件
+WizardSelectTasks=选择附加任务
+WizardSelectProgramGroup=选择开始菜单文件夹
+WizardReady=准备安装
+WizardPreparing=正在准备安装
+WizardInstalling=正在安装
+WizardUninstalling=卸载状态
+WelcomeLabel1=欢迎使用 [name] 安装向导
+WelcomeLabel2=这将把 [name/ver] 安装到您的计算机。%n%n建议在继续之前关闭所有其他应用程序。
+SelectDirDesc=选择 [name] 的安装位置
+SelectDirLabel3=安装程序将把 [name] 安装到以下文件夹。
+SelectDirBrowseLabel=单击“下一步”继续。如需选择其他文件夹，请单击“浏览”。
+DiskSpaceGBLabel=至少需要 [gb] GB 可用磁盘空间。
+DiskSpaceMBLabel=至少需要 [mb] MB 可用磁盘空间。
+CannotInstallToNetworkDrive=无法将程序安装到网络驱动器。
+DiskSpaceWarningTitle=磁盘空间不足
+DiskSpaceWarning=安装至少需要 %1 KB 可用空间，但所选驱动器仅有 %2 KB 可用。%n%n仍要继续吗？
+SelectStartMenuFolderDesc=选择开始菜单中的快捷方式文件夹
+SelectStartMenuFolderLabel3=安装程序将在以下开始菜单文件夹中创建快捷方式。
+SelectTasksDesc=选择要执行的附加任务
+SelectTasksLabel2=选择安装 [name] 时要执行的附加任务，然后单击“下一步”。
+ReadyLabel1=安装程序已准备好开始在您的计算机上安装 [name]。
+ReadyLabel2a=单击“安装”继续安装，或单击“上一步”检查或更改设置。
+ReadyLabel2b=单击“安装”继续安装。
+ReadyMemoDir=安装位置：
+ReadyMemoGroup=开始菜单文件夹：
+ReadyMemoTasks=附加任务：
+PreparingDesc=正在准备在您的计算机上安装 [name]。
+InstallingLabel=正在安装 [name]，请稍候。
+FinishedHeadingLabel=已完成 [name] 安装向导
+FinishedLabel=已在您的计算机上成功安装 [name]。您可以通过创建的快捷方式启动程序。
+FinishedLabelNoIcons=已在您的计算机上成功安装 [name]。
+ButtonBack=< 上一步(&B)
+ButtonNext=下一步(&N) >
+ButtonInstall=安装(&I)
+ButtonCancel=取消
+ButtonOK=确定
+ButtonYes=是(&Y)
+ButtonNo=否(&N)
+ButtonFinish=完成(&F)
+ButtonBrowse=浏览(&B)...
+ButtonNewFolder=新建文件夹(&M)
+ButtonStopDownload=停止下载(&S)
+ButtonStopExtraction=停止解压(&S)
+ClickNext=单击“下一步”继续。
+ClickFinish=单击“完成”退出安装程序。
+ExitSetupMessage=安装尚未完成。如果现在退出，程序将不会安装。%n%n您可以稍后再次运行安装程序以完成安装。%n%n确定要退出安装程序吗？
+ExitSetupTitle=退出安装程序
+SetupAppRunningError=安装程序检测到 %1 正在运行。%n%n请关闭所有相关程序，然后单击“确定”继续，或单击“取消”退出。
+UninstallAppRunningError=卸载程序检测到 %1 正在运行。%n%n请关闭所有相关程序，然后单击“确定”继续，或单击“取消”退出。
+ConfirmUninstall=确定要完全移除 %1 及其所有组件吗？
+UninstallAppFullTitle=%1 卸载程序
+UninstallAppTitle=卸载
+UninstallStatusLabel=正在从您的计算机中移除 %1，请稍候。
+UninstalledAll=已成功从您的计算机中移除 %1。
+UninstalledMost=%1 卸载完成。%n%n部分内容无法移除，您可以手动删除。

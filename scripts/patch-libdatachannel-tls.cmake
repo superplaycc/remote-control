@@ -1,0 +1,15 @@
+# v0.23.2 disables Windows WebSocket TLS validation unconditionally. An explicit
+# PEM trust bundle works with OpenSSL and must retain certificate/host checking.
+set(_tls_source "${REMOTE_LIBDATACHANNEL_SOURCE}/src/impl/websocket.cpp")
+file(READ "${_tls_source}" _tls_contents)
+set(_tls_original "if (std::exchange(verify, false)) {")
+set(_tls_patched "if (!config.caCertificatePemFile && std::exchange(verify, false)) {")
+string(FIND "${_tls_contents}" "${_tls_original}" _tls_original_position)
+string(FIND "${_tls_contents}" "${_tls_patched}" _tls_patched_position)
+if(NOT _tls_original_position EQUAL -1)
+  string(REPLACE "${_tls_original}" "${_tls_patched}" _tls_contents "${_tls_contents}")
+  file(WRITE "${_tls_source}" "${_tls_contents}")
+  message(STATUS "Patched libdatachannel Windows explicit-CA TLS verification")
+elseif(_tls_patched_position EQUAL -1)
+  message(FATAL_ERROR "Unexpected libdatachannel TLS implementation: review Windows verification patch before building")
+endif()
